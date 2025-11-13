@@ -1,7 +1,7 @@
 <HTML>
 <HEAD><TITLE>Hola PH</TITLE></HEAD>
 <BODY>
-<?php echo '<p>Hola Caracola</p>'; ?>
+<?php echo '<p>Hellow Caracola</p>'; ?>
 <BODY>
 
 </HTML>
